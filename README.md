@@ -1,41 +1,27 @@
-<h1 align="center">Hi 👋, I'm Bibek</h1>
+# Hi, I'm Bibek 👋
 
-<h3 align="center">BSc CSIT Student | Technology Enthusiast</h3>
+🎓 BSc CSIT Student at Patan Multiple Campus  
+💻 Aspiring Software Engineer  
+🌱 Currently learning C Programming  
+🚀 Interested in Java, Full-Stack Development and Software Engineering  
 
-<p align="center">
-  Exploring technology, learning programming,
-  and building my skills one step at a time.
-</p>
+## About Me
+- Exploring computer science and programming.
+- Building projects while learning.
+- Improving my problem-solving skills.
+- Based in Kathmandu, Nepal.
 
----
+## Current Focus
+- C Programming
+- Git & GitHub## 🛠️ Technologies & Tools
 
-### 👨‍💻 About Me
-
-- 🎓 BSc CSIT Student
-- 🌱 Currently learning programming and computer science
-- 💻 Interested in technology and software development
-- 🚀 Exploring new tools and technologies
-- 📍 Kathmandu, Nepal
-
-### 🎯 My Goals
-
-- Build strong programming fundamentals
-- Work on real-world projects
-- Learn new technologies
-- Grow as a software engineer
-
-### 🛠️ Technologies & Tools
-
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=c,git,github,vscode" />
 </p>
+- Programming Fundamentals
 
-### 📫 Connect With Me
-
-- GitHub: [@bibek-cs](https://github.com/bibek-cs)
+## My Goal
+To become a Software Engineer and build useful real-world applications.
 
 ---
-
-<p align="center">
-  <i>Learning today, building tomorrow. 🚀</i>
-</p>
+*Learning today, building tomorrow.*
