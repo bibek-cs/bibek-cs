@@ -1,16 +1,41 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Bibek</h1>
 
-<!--
-**bibek-cs/bibek-cs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">BSc CSIT Student | Technology Enthusiast</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Exploring technology, learning programming,
+  and building my skills one step at a time.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👨‍💻 About Me
+
+- 🎓 BSc CSIT Student
+- 🌱 Currently learning programming and computer science
+- 💻 Interested in technology and software development
+- 🚀 Exploring new tools and technologies
+- 📍 Kathmandu, Nepal
+
+### 🎯 My Goals
+
+- Build strong programming fundamentals
+- Work on real-world projects
+- Learn new technologies
+- Grow as a software engineer
+
+### 🛠️ Technologies & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,git,github,vscode" />
+</p>
+
+### 📫 Connect With Me
+
+- GitHub: [@bibek-cs](https://github.com/bibek-cs)
+
+---
+
+<p align="center">
+  <i>Learning today, building tomorrow. 🚀</i>
+</p>
