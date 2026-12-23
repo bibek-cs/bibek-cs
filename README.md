@@ -15,7 +15,7 @@
 - C Programming
 - Git & GitHub##
 - Programming Fundamentals
-- - 🛠️ Technologies & Tools
+-  🛠️ Technologies & Tools
 <p align="left">
   <img src="https://skillicons.dev/icons?i=c,git,github,vscode" />
 </p>
