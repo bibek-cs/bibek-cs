@@ -14,11 +14,11 @@
 ## Current Focus
 - C Programming
 - Git & GitHub##
-- 🛠️ Technologies & Tools
+- Programming Fundamentals
+- - 🛠️ Technologies & Tools
 <p align="left">
   <img src="https://skillicons.dev/icons?i=c,git,github,vscode" />
 </p>
-- Programming Fundamentals
 
 ## My Goal
 To become a Software Engineer and build useful real-world applications.
