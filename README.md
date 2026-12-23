@@ -13,8 +13,8 @@
 
 ## Current Focus
 - C Programming
-- Git & GitHub## 🛠️ Technologies & Tools
-
+- Git & GitHub##
+- 🛠️ Technologies & Tools
 <p align="left">
   <img src="https://skillicons.dev/icons?i=c,git,github,vscode" />
 </p>
