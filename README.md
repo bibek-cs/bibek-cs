@@ -11,6 +11,16 @@
 - Improving my problem-solving skills.
 - Based in Kathmandu, Nepal.
 
+## 💼 Experience & Leadership
+
+### Admin — Khelkura
+*Sports Media & Digital Content*
+
+- Manage and support social media platforms.
+- Coordinate sports content publishing and updates.
+- Contribute to digital content management and audience engagement.
+- Support the growth of Khelkura's online presence.
+
 ## Current Focus
 - C Programming
 - Git & GitHub##
